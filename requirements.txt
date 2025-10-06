@@ -1,0 +1,6 @@
+aiogram>=3.0.0
+SQLAlchemy~=2.0.43
+asyncpg
+telethon
+python-dotenv
+alembic  # для миграций БД

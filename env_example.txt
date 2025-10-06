@@ -1,0 +1,17 @@
+# Telegram Bot Configuration
+BOT_TOKEN=your_bot_token_here
+
+# Telegram API Configuration (получить на https://my.telegram.org)
+API_ID=your_api_id_here
+API_HASH=your_api_hash_here
+
+# Phone number for user account (для чтения каналов)
+PHONE_NUMBER=+1234567890
+
+# Database Configuration
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=password
+POSTGRES_DB=botdb
+
+# Admin Chat ID (будет установлен через команду /set_admin_chat)
+ADMIN_CHAT_ID=your_admin_chat_id_here
